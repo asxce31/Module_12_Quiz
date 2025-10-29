@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ugly UI Showcase</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ugly UI Showcase</h1>
+    <p>A deliberately ugly UI screenshot and notes on how to improve it.</p>
+  </header>
+
+  <main>
+    <section id="screenshot">
+      <h2>Screenshot of the ugliest UI I've ever seen</h2>
+      <img src="ugly-ui.png" alt="Ugly UI screenshot" />
+    </section>
+
+    <section id="analysis">
+      <h2>What is wrong with this UI?</h2>
+      <ul>
+        <li>Clashing colors and poor contrast make reading difficult.</li>
+        <li>Poor alignment and inconsistent spacing cause cognitive load.</li>
+        <li>Too many controls with no clear affordance or hierarchy.</li>
+        <li>No accessible labels or semantic structure for screen readers.</li>
+        <li>Non-standard components and tiny touch targets.</li>
+      </ul>
+
+      <h2>How I would improve it (high-level)</h2>
+      <ol>
+        <li>Establish a restrained color palette (2–3 colors + neutrals) and test for contrast ratios (WCAG AA/AAA).</li>
+        <li>Introduce a clear typographic scale and consistent spacing system (e.g., 8px grid).</li>
+        <li>Prioritize content using visual hierarchy: headings, subheadings, primary CTA.</li>
+        <li>Replace decorative elements with semantic HTML and ARIA attributes for accessibility.</li>
+        <li>Simplify controls: group related actions, use progressive disclosure, and keep touch targets >=44px.</li>
+        <li>Add unit/integration UI tests and run visual regression to prevent future regressions.</li>
+      </ol>
+    </section>
+
+    <section id="tech">
+      <h2>Automation & Quality Checks included</h2>
+      <ul>
+        <li>ESLint JavaScript lint step in GitHub Actions — the workflow will fail if JavaScript violates rules (we intentionally broke a rule to test this).</li>
+        <li>GitHub Actions workflow that builds and publishes to GitHub Pages using the <code>gh-pages</code> action.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Repository prepared for submission. See <code>.github/workflows/deploy.yml</code> for CI/CD details.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

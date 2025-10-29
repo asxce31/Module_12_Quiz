@@ -1,0 +1,14 @@
+/* Intentionally tacky styling for demonstration */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffd700, #ff69b4);
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+header { padding: 24px; text-align: center; }
+main { padding: 24px; max-width: 900px; margin: 0 auto; background: rgba(255,255,255,0.85); border-radius: 12px; }
+img { max-width: 100%; border: 8px dashed #000; }
+h1, h2 { text-shadow: 2px 2px 0px rgba(0,0,0,0.2); }
+ul, ol { line-height: 1.6; }
+footer { text-align:center; padding: 12px; font-size: .9rem; }
