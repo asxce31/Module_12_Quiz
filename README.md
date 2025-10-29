@@ -44,7 +44,3 @@ This repository contains a small static site that showcases an intentionally ugl
   "Intentionally break a JS rule (omit required semicolon) in main.js to cause the lint step to fail, demonstrating the quality gate."
 ]
 
-## Notes and limitations
-- I (this assistant) cannot create GitHub repositories or push to your GitHub account from this environment. Please follow the instructions above to publish the site and make the repo public.
-- After you push and the workflow passes, enable GitHub Pages to serve from the `gh-pages` branch (Settings → Pages) or use the repository's Pages configuration if using the automatic publishing via actions-gh-pages.
-
